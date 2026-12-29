@@ -1,18 +1,6 @@
 import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
-import {
-  BASKET_SEATS,
-  FEE_BASKET,
-  FEE_DESK,
-  FEE_PLATFORM,
-  FEE_URL,
-  QUOTE,
-  TAX,
-  TICKER,
-  TRADERS,
-  oppositeStance,
-  type Trader,
-} from "@/data/game";
+import { TRADERS, oppositeStance, type Trader } from "@/data/game";
 import { BrandMark, CaBox, GlobeMark, Meter, MiniChart, ModeNav, Spark } from "@/components/chrome";
 
 const TAPE = [
@@ -215,29 +203,19 @@ function AcceptCard({ trader, onClose }: { trader: Trader; onClose: () => void }
         <p className="kicker">Riding with {trader.name}</p>
         <h2 id="accept-title">$MRSTOCK</h2>
         <p className="accept-lead">
-          LetsCash. Pool is {QUOTE}. Tax {TAX}%, locked at launch. {FEE_PLATFORM}% is the platform.{" "}
-          {FEE_DESK}% is the desk wallet. {FEE_BASKET}% buys NVDA, SPY and MU for holders. Those
-          three are not edited later. The helper is on chain. The coin address is on the plaque.
-          This page cannot sign bind.
+          The coin is not live. When the launch details are final they go on the rules page, and
+          then the address goes on the plaque.
         </p>
-        <dl className="pair-block">
-          <div>
-            <dt>Tax · set once · not live</dt>
-            <dd>
-              {FEE_PLATFORM}% / {FEE_DESK}% / {FEE_BASKET}%
-            </dd>
-          </div>
-        </dl>
         <div className="accept-actions">
-          <a className="solid ghost" href={FEE_URL} target="_blank" rel="noreferrer">
-            LetsCash fee rules
-          </a>
+          <Link className="solid ghost" to="/rules">
+            Read the rules
+          </Link>
           <Link className="solid" to="/desk">
             Open the desk
           </Link>
         </div>
         <p className="fine">
-          Name MrStock, ticker ${TICKER}, tax {TAX}%. {BASKET_SEATS} stocks, not ten. Not Hood10.
+          A parody.
           Not those people. Not those firms. Not a fund. Not advice.
         </p>
         <CaBox tone="inset" />

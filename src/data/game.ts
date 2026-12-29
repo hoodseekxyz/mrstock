@@ -2,52 +2,11 @@ export const CHAIN_ID = 4663;
 export const CHAIN_NAME = "Robinhood Chain";
 export const TICKER = "MRSTOCK";
 export const SUPPLY = 1_000_000_000;
-export const FEE_URL = "https://letscash.fun/about";
-export const QUOTE = "ETH";
-/** 0.7% only. Not the basket. */
-export const DESK_WALLET = "0xa18d8924482B29c16652345C38620EC83f436c07";
-/** On chain. Coin is set when bind reads the pool. */
-export const HELPER = "0x8E993d7871F5c1EBD9433e3740508EDa12BC3881";
-export const COIN = "0x5ada246419301dc7e49e66603bf32dbf4e3981cc";
-/** LetsCash keeps 0.3% of the trade at every rate. The rest is the launch share. */
-export const TAX = 3;
-export const FEE_PLATFORM = 0.3;
-export const FEE_DESK = 0.7;
-export const FEE_BASKET = 2;
-
-export type BasketSeat = {
-  symbol: string;
-  name: string;
-  address: string;
-};
-
-/** Frozen at deploy. A fourth name is a new helper, not an edit to this list. */
-export const BASKET: BasketSeat[] = [
-  {
-    symbol: "NVDA",
-    name: "NVIDIA",
-    address: "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
-  },
-  {
-    symbol: "SPY",
-    name: "S&P 500",
-    address: "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C",
-  },
-  {
-    symbol: "MU",
-    name: "Micron",
-    address: "0xfF080c8ce2E5feadaCa0Da81314Ae59D232d4afD",
-  },
-];
-
-export const BASKET_SEATS = BASKET.length;
+/** The coin address, once it exists. Empty: the plaque says it is not live. */
+export const COIN = "";
 
 export function tokenUrl(address: string): string {
-  return `https://robinhoodchain.blockscout.com/token/${address}`;
-}
-
-export function addressUrl(address: string): string {
-  return `https://robinhoodchain.blockscout.com/address/${address}`;
+  return `https://robin.etherscan.io/token/${address}`;
 }
 
 export const X_URL = "https://x.com/MrStockXYZ";

@@ -11,10 +11,10 @@ Paste these. The pictures are the five riders from the desk, not those people an
 
 ## Bio
 
-160 karakter sınırı. Bu 113.
+160 karakter sınırı.
 
 ```
-Tony Stock Pro Trader. Five riders. One tape. $MRSTOCK on LetsCash, tax 3%. Parody. Not those people. Not a fund.
+Tony Stock Pro Trader. Five riders. One tape. Coin not live yet. Parody. Not those people. Not a fund.
 ```
 
 Link alanına: `https://mrstock.xyz`
@@ -25,10 +25,7 @@ Link alanına: `https://mrstock.xyz`
 The desk is open.
 
 Five riders. One tape.
-LetsCash. Tax 3%, once.
-0.3 platform. 0.7 desk. 2 buys three stocks.
-
-The helper is on chain. The coin address is on the plaque. Bind is still open.
+The coin is not live. Details first, then the address.
 
 mrstock.xyz
 $MRSTOCK

@@ -20,17 +20,9 @@ Wolf of Wall Ride is the grey suit and the red tie. Volatility is a spot. Buy lo
 
 Pick one. Arrows move the floor. Rotate flips the stance. Bio is the chalkboard. Accept opens the card.
 
-## The tax
+## The coin
 
-$MRSTOCK is built for LetsCash, not for a stock-token pair.
-
-The tax is 3% on the buy and 3% on the sell, set once. The pool is ETH. LetsCash keeps 0.3% of the trade. 0.7% is the desk wallet. 2% is named to a helper that buys NVDA, SPY and MU and sends them to holders.
-
-Those three are locked in the helper. A fourth name is not an edit. It is a new helper, and the fee stream has to be handed to it. The helper is on chain at 0x8E993d7871F5c1EBD9433e3740508EDa12BC3881. The coin is 0x5ada246419301dc7e49e66603bf32dbf4e3981cc. The stream is not bound until bind.
-
-The plaque shows the coin. Bind still has to be signed.
-
-The ten lines on the desk are a parody tape. They are not the three.
+Not live. Two earlier contracts from October 2026 are retired. The next launch gets its details on the rules page first and its address after that.
 
 ## What this is not
 
