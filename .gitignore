@@ -7,3 +7,4 @@ artifacts
 .grok
 *.log
 .DS_Store
+.env*
