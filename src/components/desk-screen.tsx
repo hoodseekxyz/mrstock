@@ -30,8 +30,8 @@ export function DeskScreen() {
           <p className="kicker">MrStock · the desk</p>
           <h1>The floor is open. The coin is not.</h1>
           <p>
-            ${TICKER} is not live. The launch details go up here when they are final, before the
-            address does. Until then this is a skate shop with a trading floor in it.
+            ${TICKER} is not live. It launches on Pons, on Robinhood Chain. What a trade costs goes on the
+            rules page before the address goes on the plaque. Until then this is a skate shop with a trading floor in it.
           </p>
         </section>
 

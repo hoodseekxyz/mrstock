@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Tony Stock Pro Trader. Pick a rider. The coin is not live. Parody. Not a fund.",
+          "Tony Stock Pro Trader. Pick a rider. The coin launches on Pons and is not live yet. Parody. Not a fund.",
       },
       { name: "theme-color", content: "#121418" },
     ],

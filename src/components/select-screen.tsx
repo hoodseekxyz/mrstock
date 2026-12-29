@@ -203,8 +203,8 @@ function AcceptCard({ trader, onClose }: { trader: Trader; onClose: () => void }
         <p className="kicker">Riding with {trader.name}</p>
         <h2 id="accept-title">$MRSTOCK</h2>
         <p className="accept-lead">
-          The coin is not live. When the launch details are final they go on the rules page, and
-          then the address goes on the plaque.
+          The coin is not live. It launches on Pons, on Robinhood Chain. The costs go on the rules
+          page first, then the address goes on the plaque.
         </p>
         <div className="accept-actions">
           <Link className="solid ghost" to="/rules">

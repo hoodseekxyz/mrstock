@@ -14,7 +14,7 @@ Paste these. The pictures are the five riders from the desk, not those people an
 160 karakter sınırı.
 
 ```
-Tony Stock Pro Trader. Five riders. One tape. Coin not live yet. Parody. Not those people. Not a fund.
+Tony Stock Pro Trader. Five riders. One tape. Coming on Pons, not live. Parody. Not those people. Not a fund.
 ```
 
 Link alanına: `https://mrstock.xyz`
@@ -25,7 +25,7 @@ Link alanına: `https://mrstock.xyz`
 The desk is open.
 
 Five riders. One tape.
-The coin is not live. Details first, then the address.
+The coin is not live. It launches on Pons. Costs first, then the address.
 
 mrstock.xyz
 $MRSTOCK
