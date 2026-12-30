@@ -1,19 +1,15 @@
 import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
-import { TRADERS, oppositeStance, type Trader } from "@/data/game";
-import { BrandMark, CaBox, GlobeMark, Meter, MiniChart, ModeNav, Spark } from "@/components/chrome";
-
-const TAPE = [
-  { name: "S&P 500", value: "4,567.23", change: "+1.26%" },
-  { name: "NASDAQ", value: "14,236.19", change: "+1.48%" },
-  { name: "DOW", value: "35,678.41", change: "+1.12%" },
-];
+import { COIN, TICKER, TRADERS, oppositeStance, type Trader } from "@/data/game";
+import { useTape } from "@/lib/use-tape";
+import { BrandMark, CaBox, GlobeMark, Meter, ModeNav, OkbChart, Spark } from "@/components/chrome";
 
 export function SelectScreen() {
   const [index, setIndex] = useState(0);
   const [spins, setSpins] = useState(0);
   const [bioOn, setBioOn] = useState(true);
   const [cardOn, setCardOn] = useState(false);
+  const tape = useTape();
   const trader = TRADERS[index] ?? TRADERS[0];
   const stance = spins % 2 === 0 ? trader.stance : oppositeStance(trader.stance);
   const yaw = [0, 12, 0, -12][spins % 4] ?? 0;
@@ -74,14 +70,24 @@ export function SelectScreen() {
               </span>
             </div>
             <div className="metal tape">
-              {TAPE.map((row) => (
-                <div key={row.name} className="tape-cell">
-                  <span className="tape-name">{row.name}</span>
-                  <span className="tape-value">{row.value}</span>
-                  <span className="tape-up">{row.change}</span>
-                </div>
-              ))}
-              <Spark values={trader.chart} />
+              <div className="tape-cell">
+                <span className="tape-name">OKB</span>
+                <span className="tape-value">{tape?.okb ? `$${tape.okb.last.toFixed(2)}` : "—"}</span>
+                <span className={tape?.okb && tape.okb.change < 0 ? "tape-up tape-down" : "tape-up"}>
+                  {tape?.okb ? `${tape.okb.change >= 0 ? "+" : ""}${tape.okb.change.toFixed(2)}%` : "24h"}
+                </span>
+              </div>
+              <div className="tape-cell">
+                <span className="tape-name">X Layer block</span>
+                <span className="tape-value">{tape?.block ? tape.block.toLocaleString("en-US") : "—"}</span>
+                <span className="tape-up">One a second</span>
+              </div>
+              <div className="tape-cell">
+                <span className="tape-name">Gas</span>
+                <span className="tape-value">{tape?.gasGwei ? `${Number(tape.gasGwei.toPrecision(2))} gwei` : "—"}</span>
+                <span className="tape-up">Paid in OKB</span>
+              </div>
+              <Spark values={tape?.day ?? []} />
             </div>
             <CaBox />
           </div>
@@ -112,6 +118,10 @@ export function SelectScreen() {
                 </li>
               ))}
             </ul>
+            <p className="special">
+              <span>Special</span>
+              <b>{trader.special}</b>
+            </p>
             <footer className="stat-foot">
               <span>
                 {trader.stance} / {oppositeStance(trader.stance)}
@@ -133,22 +143,7 @@ export function SelectScreen() {
           </section>
 
           <aside className="slate chart-card">
-            <MiniChart values={trader.chart} />
-            <div className="chart-axis" aria-hidden="true">
-              <span>5400</span>
-              <span>5200</span>
-              <span>5000</span>
-              <span>4800</span>
-              <span>4500</span>
-            </div>
-            <div className="chart-months">
-              <span>Jan</span>
-              <span>Feb</span>
-              <span>Mar</span>
-              <span>Apr</span>
-              <span>May</span>
-              <span>Jun</span>
-            </div>
+            <OkbChart weeks={tape?.weeks ?? []} />
           </aside>
         </div>
 
@@ -201,9 +196,11 @@ function AcceptCard({ trader, onClose }: { trader: Trader; onClose: () => void }
       <button className="modal-dim" type="button" aria-label="Close" onClick={onClose} />
       <div className="metal accept">
         <p className="kicker">Riding with {trader.name}</p>
-        <h2 id="accept-title">$PROTRADER</h2>
+        <h2 id="accept-title">${TICKER}</h2>
         <p className="accept-lead">
-          The coin is live on Pons, on Robinhood Chain. The address on the plaque is the only one.
+          {COIN
+            ? "Live on Xeno, on X Layer, paired with OKB. The address on the plaque is the only one."
+            : "Dropping in on Xeno, on X Layer, paired with OKB. The address goes on the plaque first."}
         </p>
         <div className="accept-actions">
           <Link className="solid ghost" to="/rules">

@@ -1,10 +1,14 @@
 import { useMemo } from "react";
-import { SEATS, TICKER, practicePrice } from "@/data/game";
-import { BrandMark, CaBox, ModeNav } from "@/components/chrome";
+import { COIN, LIP_OKB, SEATS, TICKER, practicePrice } from "@/data/game";
+import { BrandMark, CaBox, ModeNav, Ramp } from "@/components/chrome";
+import { useTape } from "@/lib/use-tape";
 
 const PRACTICE_NOW = Date.UTC(2026, 0, 2, 14, 30, 0);
 
 export function DeskScreen() {
+  const tape = useTape();
+  const curve = tape?.curve ?? null;
+  const inOkb = (curve?.progress ?? 0) * LIP_OKB;
   const quotes = useMemo(
     () =>
       SEATS.map((seat, i) => {
@@ -28,11 +32,32 @@ export function DeskScreen() {
 
         <section className="metal hero">
           <p className="kicker">MrStock · the desk</p>
-          <h1>The floor is open. So is the coin.</h1>
+          <h1>{COIN ? "The floor is open. So is the coin." : "The floor is open. The coin is next."}</h1>
           <p>
-            ${TICKER} is live on Pons, on Robinhood Chain. The address on
-            the plaque is the only one. The floor below is still practice.
+            {COIN
+              ? `$${TICKER} is live on Xeno, on X Layer, paired with OKB. The address on the plaque is the only one.`
+              : `$${TICKER} drops in on Xeno, on X Layer, paired with OKB. The address goes on the plaque first.`}{" "}
+            The floor below is practice.
           </p>
+        </section>
+
+        <CaBox />
+
+        <section className="slate board ramp-card">
+          <header className="board-head">
+            <div>
+              <h2>The ramp</h2>
+              <p>
+                {curve?.migrated
+                  ? "Over the lip. The curve is sold and the coin has migrated."
+                  : `A Xeno coin climbs a curve. ${LIP_OKB} OKB in, it goes over the lip and migrates.`}
+              </p>
+            </div>
+            <span className="ramp-read">
+              <b>{COIN ? (curve ? (curve.migrated ? `${LIP_OKB}` : inOkb.toFixed(2)) : "—") : "0"}</b> of {LIP_OKB} OKB
+            </span>
+          </header>
+          <Ramp progress={curve?.progress ?? 0} migrated={curve?.migrated ?? false} />
         </section>
 
         <section className="slate board">
@@ -48,7 +73,6 @@ export function DeskScreen() {
               <span>Seat</span>
               <span>Practice</span>
               <span>1m</span>
-              <span>Weight</span>
               <span>Covers</span>
             </div>
             {quotes.map((seat) => (
@@ -65,7 +89,6 @@ export function DeskScreen() {
                   {seat.change >= 0 ? "+" : ""}
                   {seat.change.toFixed(2)}%
                 </span>
-                <span className="mono">—</span>
                 <span className="cover">
                   <b>{seat.rider}</b>
                   <small>{seat.blurb}</small>
@@ -74,8 +97,6 @@ export function DeskScreen() {
             ))}
           </div>
         </section>
-
-        <CaBox />
 
         <p className="footer-note">
           Parody desk. These riders are not those people and not those firms. ${TICKER} is a meme,

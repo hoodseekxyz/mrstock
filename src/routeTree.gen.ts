@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DeskRouteImport } from './routes/desk'
 import { Route as RulesRouteImport } from './routes/rules'
+import { Route as ApiTapeRouteImport } from './routes/api/tape'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,35 +29,44 @@ const RulesRoute = RulesRouteImport.update({
   path: '/rules',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiTapeRoute = ApiTapeRouteImport.update({
+  id: '/api/tape',
+  path: '/api/tape',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/desk': typeof DeskRoute
   '/rules': typeof RulesRoute
+  '/api/tape': typeof ApiTapeRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/desk': typeof DeskRoute
   '/rules': typeof RulesRoute
+  '/api/tape': typeof ApiTapeRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/desk': typeof DeskRoute
   '/rules': typeof RulesRoute
+  '/api/tape': typeof ApiTapeRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/desk' | '/rules'
+  fullPaths: '/' | '/desk' | '/rules' | '/api/tape'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/desk' | '/rules'
-  id: '__root__' | '/' | '/desk' | '/rules'
+  to: '/' | '/desk' | '/rules' | '/api/tape'
+  id: '__root__' | '/' | '/desk' | '/rules' | '/api/tape'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DeskRoute: typeof DeskRoute
   RulesRoute: typeof RulesRoute
+  ApiTapeRoute: typeof ApiTapeRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,6 +92,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RulesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/tape': {
+      id: '/api/tape'
+      path: '/api/tape'
+      fullPath: '/api/tape'
+      preLoaderRoute: typeof ApiTapeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -89,6 +106,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DeskRoute: DeskRoute,
   RulesRoute: RulesRoute,
+  ApiTapeRoute: ApiTapeRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

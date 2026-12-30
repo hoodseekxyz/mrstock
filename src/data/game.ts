@@ -1,16 +1,15 @@
-export const CHAIN_ID = 4663;
-export const CHAIN_NAME = "Robinhood Chain";
 export const TICKER = "PROTRADER";
-export const SUPPLY = 1_000_000_000;
-/** The coin on Pons, 30 December 2026. */
-export const COIN = "0x552edfba155277450771210e26c16c2c36ce7bf7";
+/** The coin on Xeno, X Layer. Empty until it opens; every text on the site follows it. */
+export const COIN = "";
+/** Where the Xeno curve ends and the coin migrates. */
+export const LIP_OKB = 60;
 
-export function ponsUrl(address: string): string {
-  return `https://ponsfamily.com/launchpad/${address}`;
+export function xenoUrl(address: string): string {
+  return `https://xeno.cash/token/${address}`;
 }
 
 export function tokenUrl(address: string): string {
-  return `https://robin.etherscan.io/token/${address}`;
+  return `https://web3.okx.com/explorer/x-layer/evm/address/${address}`;
 }
 
 export type Stat = { label: string; value: number };
@@ -25,8 +24,9 @@ export type Trader = {
   stance: "GOOFY" | "REGULAR";
   bio: string;
   line: string;
+  /** The move only this rider has. */
+  special: string;
   stats: Stat[];
-  chart: number[];
 };
 
 const STATS = [
@@ -56,8 +56,8 @@ export const TRADERS: Trader[] = [
     stance: "GOOFY",
     bio: "Wall Street legend. Markets, maneuvers, and massive returns. Tony Stock blends precision, risk and creativity like no one else. Numbers are just another line to ride.",
     line: "Numbers are just another line. Drop in.",
+    special: "60 OKB lip stall",
     stats: stats([7, 5, 6, 4, 8, 5, 3, 6, 7]),
-    chart: [18, 22, 21, 28, 34, 33, 41, 48, 46, 55, 62, 74],
   },
   {
     id: "bear",
@@ -69,8 +69,8 @@ export const TRADERS: Trader[] = [
     stance: "REGULAR",
     bio: "Lives for the next trade. If there's a loophole, he'll find it, leverage it, and double it. Discipline is for other people. It worked yesterday, it'll work again.",
     line: "Loophole. Leverage. Double. Next trade.",
+    special: "Triple-leverage Burnside",
     stats: stats([8, 9, 6, 5, 4, 3, 9, 2, 8]),
-    chart: [40, 36, 44, 38, 52, 48, 61, 58, 70, 66, 78, 84],
   },
   {
     id: "ray",
@@ -82,8 +82,8 @@ export const TRADERS: Trader[] = [
     stance: "REGULAR",
     bio: "Has a principle for every trick and a 400-page explanation for every fall. Before he drops in, everyone must agree on what a ramp is.",
     line: "Agree on the ramp. Then we drop.",
+    special: "Principled gas grind",
     stats: stats([8, 4, 5, 9, 6, 8, 3, 9, 2]),
-    chart: [22, 24, 27, 29, 33, 36, 40, 44, 49, 53, 58, 63],
   },
   {
     id: "warren",
@@ -95,8 +95,8 @@ export const TRADERS: Trader[] = [
     stance: "GOOFY",
     bio: "Half trader, half shredder. Finds alpha in unexpected places. Same lines on a mountain or a chart — discipline, flow, and conviction. Warren Shreddit believes the best trades (and runs) come from thinking differently.",
     line: "Think differently. Then push.",
+    special: "21M forever hold",
     stats: stats([9, 3, 4, 8, 5, 7, 2, 9, 3]),
-    chart: [30, 32, 31, 36, 35, 42, 48, 47, 54, 60, 66, 71],
   },
   {
     id: "wolf",
@@ -108,8 +108,8 @@ export const TRADERS: Trader[] = [
     stance: "REGULAR",
     bio: "Part trader, part skater, all momentum. The Wolf of Wall Ride turns volatility into a playground. He sees markets like spots — lines everywhere, opportunity in motion. Buy low, pop high, never stop rolling.",
     line: "Street, Mr. Stock. Big doll. One shot, big doll. Level one. Blockbusters up.",
+    special: "One-second wallride",
     stats: stats([6, 8, 5, 3, 9, 4, 8, 3, 9]),
-    chart: [16, 28, 24, 40, 36, 52, 48, 64, 58, 76, 70, 88],
   },
 ];
 
@@ -124,44 +124,44 @@ export type Seat = {
 
 export const SEATS: Seat[] = [
   {
-    ticker: "SPYLINE",
-    name: "The pair on the wall",
+    ticker: "SIXTY",
+    name: "The lip",
     rider: "Tony Stock",
     face: "/riders/tony-face.jpg?v=frame",
     base: 456.7,
-    blurb: "The tape everyone stares at. A desk seat, not a share of any fund.",
+    blurb: "Sixty OKB to the top of the ramp. Everyone stares at it.",
   },
   {
-    ticker: "NASPOP",
-    name: "Hang time",
+    ticker: "ONESEC",
+    name: "The one-second block",
     rider: "Wolf of Wall Ride",
     face: "/riders/wolf-face.jpg?v=frame",
     base: 142.36,
-    blurb: "Noisy tech tape. Pop high, eat floor, keep the line.",
+    blurb: "X Layer lands a block about every second. Blink and you missed the trick.",
   },
   {
-    ticker: "DOWOLLIE",
-    name: "The slow ramp",
+    ticker: "GASGRIND",
+    name: "Gas grind",
     rider: "Ray D'Ollie-O",
     face: "/riders/ray-face.jpg?v=frame",
     base: 356.78,
-    blurb: "A long explanation and a gentle ramp. Agree on the drop.",
+    blurb: "Every push on X Layer costs a little OKB. Ray wants that in writing.",
   },
   {
-    ticker: "VIXKICK",
-    name: "Chaos seat",
+    ticker: "BURNSIDE",
+    name: "The big burn",
     rider: "Bear Stearns",
     face: "/riders/bear-face.jpg?v=frame",
     base: 18.4,
-    blurb: "Volatility as a playground. Can go to zero. So can the coin.",
+    blurb: "65 million OKB gone in one go. Bear calls that a warm-up.",
   },
   {
-    ticker: "BULLRUN",
-    name: "The statue",
+    ticker: "CAP21",
+    name: "Twenty-one million",
     rider: "Tony Stock",
     face: "/riders/tony-face.jpg?v=frame",
     base: 88.2,
-    blurb: "Chrome bull energy. Momentum until it isn't.",
+    blurb: "That is all the OKB there will ever be. No more decks get pressed.",
   },
   {
     ticker: "BEARPUT",

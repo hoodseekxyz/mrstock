@@ -14,7 +14,7 @@ Paste these. The pictures are the five riders from the desk, not those people an
 160 karakter sınırı.
 
 ```
-Tony Stock Pro Trader. Five riders. One tape. Coming on Pons, not live. Parody. Not those people. Not a fund.
+Tony Stock Pro Trader. Five riders. One tape. Next on Xeno, X Layer, with OKB. Parody. Not those people. Not a fund.
 ```
 
 Link alanına: `https://mrstock.xyz`
@@ -25,10 +25,11 @@ Link alanına: `https://mrstock.xyz`
 The desk is open.
 
 Five riders. One tape.
-The coin is not live. It launches on Pons. The address goes on the site when it is.
+The coin is not live. It drops in on Xeno, on X Layer, paired with OKB.
+60 OKB to the lip. The address goes on the site first.
 
 mrstock.xyz
-$MRSTOCK
+$PROTRADER
 
 Parody floor. Not a fund. Not those firms. Not another index.
 ```
@@ -47,7 +48,7 @@ Numbers are just another line. Drop in.
 Tony Stock. Headset. Calculator. Dark suit.
 TST-001. Goofy.
 
-$MRSTOCK
+$PROTRADER
 mrstock.xyz
 ```
 
@@ -61,7 +62,7 @@ Loophole. Leverage. Double. Next trade.
 Bear Stearns brought a briefcase to a skatepark and called it a strategy.
 BRS-001. Regular.
 
-$MRSTOCK
+$PROTRADER
 ```
 
 ### Ray D'Ollie-O · RDO-013 · Regular
@@ -75,7 +76,7 @@ Ray D'Ollie-O will not ollie until the committee defines "ollie."
 Glasses. Navy sweat. Three binders.
 RDO-013. Regular.
 
-$MRSTOCK
+$PROTRADER
 ```
 
 ### Warren Shreddit · WSR-011 · Goofy
@@ -89,7 +90,7 @@ Warren Shreddit reads the filing on the way down the handrail.
 White hair. Papers. Still moving.
 WSR-011. Goofy.
 
-$MRSTOCK
+$PROTRADER
 ```
 
 ### Wolf of Wall Ride · WWR-007 · Regular
@@ -103,7 +104,7 @@ Wolf of Wall Ride. Grey suit. Red tie. One hand already a blur.
 Buy low. Pop high. Never stop rolling.
 WWR-007. Regular.
 
-$MRSTOCK
+$PROTRADER
 ```
 
 ## Article

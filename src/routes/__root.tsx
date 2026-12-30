@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Tony Stock Pro Trader. Pick a rider. The coin is live on Pons. Parody. Not a fund.",
+          "Tony Stock Pro Trader. Pick a rider. A meme coin on Xeno, X Layer, paired with OKB. Parody. Not a fund.",
       },
       { name: "theme-color", content: "#121418" },
     ],

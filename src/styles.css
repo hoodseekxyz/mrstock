@@ -1409,3 +1409,189 @@
     transition: none;
   }
 }
+
+/* X Layer edition: same steel, same riders, real numbers. */
+.metal.tape,
+.metal.ca-box {
+  background: linear-gradient(180deg, #f5f8fa 0%, #d5dee5 40%, #b4c0c8 100%);
+}
+.tape {
+  gap: 1.3rem;
+}
+.tape-value {
+  font-variant-numeric: tabular-nums;
+}
+.tape-down {
+  color: #a92323;
+}
+.special {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0.35rem 0 0.35rem;
+  padding: 0.22rem 0.5rem;
+  border-radius: 0.4rem;
+  background: var(--color-ink);
+  color: var(--color-chalk);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.special b {
+  color: var(--color-block-hot);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1;
+  text-align: right;
+}
+.chart-title {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.chart-plot {
+  position: relative;
+}
+.chart-plot .chart-axis {
+  left: 0.2rem;
+  top: 0.1rem;
+  bottom: 0.1rem;
+}
+.mini-chart .line {
+  stroke: #9ddcff;
+}
+.ramp-card {
+  overflow: hidden;
+}
+.ramp {
+  display: block;
+  width: 100%;
+  max-width: 44rem;
+  margin: 0.9rem auto 0;
+}
+.ramp-ink {
+  fill: #121418;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.ramp-ink.big {
+  font-weight: 800;
+  font-style: italic;
+  font-size: 21px;
+  letter-spacing: 0;
+}
+.ramp-read {
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+.ramp-read b {
+  color: var(--color-ticker);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 2rem;
+  line-height: 1;
+}
+.brand-compact .brand-line {
+  bottom: 5%;
+  height: 0.8rem;
+}
+.mode-nav {
+  align-items: center;
+}
+@media (min-width: 641px) {
+  .seat {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) 5.5rem 5rem minmax(0, 1.6fr);
+    gap: 1rem;
+  }
+  .seat > :nth-child(2),
+  .seat > :nth-child(3) {
+    text-align: right;
+  }
+}
+@media (min-width: 961px) {
+  .top-brand {
+    gap: 0.9rem;
+    align-items: center;
+  }
+  .mode-nav {
+    margin-top: 0;
+  }
+  .bio {
+    position: relative;
+    min-height: 0;
+    padding: 0.6rem 1rem 0.65rem;
+  }
+  .bio h3 {
+    margin-bottom: 0.2rem;
+    font-size: 1.15rem;
+  }
+  .bio p {
+    max-width: none;
+    font-size: 0.88rem;
+  }
+  .bio-mark {
+    top: 0.5rem;
+    right: 0.8rem;
+    bottom: auto;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .bio-mark .globe {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+  .bio-mark span {
+    font-size: 0.72rem;
+    max-width: none;
+  }
+  .voice {
+    max-width: 44rem;
+  }
+  .controls {
+    position: sticky;
+    bottom: 0.6rem;
+    z-index: 2;
+  }
+  .mini-chart {
+    height: 5.4rem;
+  }
+  .bull {
+    left: auto;
+    right: 2.4rem;
+    bottom: 15.6rem;
+    width: 11rem;
+  }
+}
+@media (max-width: 960px) {
+  .brand-line {
+    bottom: 6%;
+    height: 0.8rem;
+  }
+}
+@media (max-width: 640px) {
+  .seat {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 3.6rem 3.6rem;
+  }
+  .seat > :nth-child(2),
+  .seat > :nth-child(3) {
+    text-align: right;
+  }
+  .board-head .pill {
+    flex: none;
+    white-space: nowrap;
+  }
+}
