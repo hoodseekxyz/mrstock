@@ -1291,6 +1291,119 @@
   }
 }
 
+/* Phone and tablet first screen: brand and tabs, address, then the rider with nothing on his face. */
+@media (max-width: 960px) {
+  .stage {
+    position: relative;
+    overflow-x: clip;
+  }
+  .hud-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.7rem;
+  }
+  .top-brand {
+    order: -1;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.9rem;
+    padding: 0.45rem 0.45rem 0;
+  }
+  .top-brand .brand {
+    flex: none;
+  }
+  .top-brand .mode-nav {
+    margin-top: 0;
+  }
+  .top-stack {
+    flex: none;
+  }
+  .select-plaque {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .ca-box {
+    max-width: none;
+  }
+  .stage-photo {
+    position: absolute;
+    top: 10.6rem;
+    height: 46svh;
+    transform: scaleX(var(--flip, 1)) rotateY(var(--yaw, 0deg));
+  }
+  .hud-body {
+    grid-template-rows: 46svh auto auto;
+  }
+  .controls {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0;
+    overflow: visible;
+    padding: 0.4rem 0.3rem;
+  }
+  .ctl {
+    flex-direction: column;
+    gap: 0.2rem;
+    justify-content: center;
+    align-items: center;
+  }
+  .ctl span:last-child {
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+  }
+  .bio-mark {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .ca-box {
+    gap: 0.35rem 1.1rem;
+    padding: 0.55rem 1.1rem;
+  }
+  .ca-label {
+    display: none;
+  }
+  .ca-addr {
+    font-size: clamp(0.66rem, 3.15vw, 0.82rem);
+    white-space: nowrap;
+  }
+  .ca-x {
+    font-size: 0.78rem;
+    padding: 0.2rem 0;
+  }
+  a.ca-x {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .mode-link {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.6rem;
+    letter-spacing: 0.08em;
+  }
+  .controls {
+    border-radius: 1.6rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .top-brand {
+    gap: 0.7rem;
+  }
+  .top-brand .brand {
+    width: 7rem;
+  }
+  .top-brand .mode-link {
+    font-size: 0.74rem;
+    padding: 0.4rem 0.5rem;
+    letter-spacing: 0.04em;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .stage-photo {
     transition: none;
