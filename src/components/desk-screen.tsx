@@ -36,7 +36,7 @@ export function DeskScreen() {
           <p>
             {COIN
               ? `$${TICKER} is live on Xeno, on X Layer, paired with OKB. The address on the plaque is the only one.`
-              : `$${TICKER} drops in on Xeno, on X Layer, paired with OKB. The address goes on the plaque first.`}{" "}
+              : `The coin drops in on Xeno, on X Layer, paired with OKB. The address goes on the plaque first.`}{" "}
             The floor below is practice.
           </p>
         </section>
@@ -99,7 +99,7 @@ export function DeskScreen() {
         </section>
 
         <p className="footer-note">
-          Parody desk. These riders are not those people and not those firms. ${TICKER} is a meme,
+          Parody desk. These riders are not those people and not those firms. {TICKER ? `$${TICKER}` : "The coin"} is a meme,
           not equity, not an ETF, not a managed fund, and not another project’s index. The coin can
           go to zero. Nothing here is advice.
         </p>

@@ -1,4 +1,5 @@
-export const TICKER = "PROTRADER";
+/** Empty until the coin opens. Set it together with COIN. */
+export const TICKER = "";
 /** The coin on Xeno, X Layer. Empty until it opens; every text on the site follows it. */
 export const COIN = "";
 /** Where the Xeno curve ends and the coin migrates. */

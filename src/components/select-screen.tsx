@@ -196,7 +196,7 @@ function AcceptCard({ trader, onClose }: { trader: Trader; onClose: () => void }
       <button className="modal-dim" type="button" aria-label="Close" onClick={onClose} />
       <div className="metal accept">
         <p className="kicker">Riding with {trader.name}</p>
-        <h2 id="accept-title">${TICKER}</h2>
+        <h2 id="accept-title">{TICKER ? `$${TICKER}` : "Next drop"}</h2>
         <p className="accept-lead">
           {COIN
             ? "Live on Xeno, on X Layer, paired with OKB. The address on the plaque is the only one."

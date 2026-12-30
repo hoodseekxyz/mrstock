@@ -29,7 +29,7 @@ The coin is not live. It drops in on Xeno, on X Layer, paired with OKB.
 60 OKB to the lip. The address goes on the site first.
 
 mrstock.xyz
-$PROTRADER
+$[TICKER]
 
 Parody floor. Not a fund. Not those firms. Not another index.
 ```
@@ -48,7 +48,7 @@ Numbers are just another line. Drop in.
 Tony Stock. Headset. Calculator. Dark suit.
 TST-001. Goofy.
 
-$PROTRADER
+$[TICKER]
 mrstock.xyz
 ```
 
@@ -62,7 +62,7 @@ Loophole. Leverage. Double. Next trade.
 Bear Stearns brought a briefcase to a skatepark and called it a strategy.
 BRS-001. Regular.
 
-$PROTRADER
+$[TICKER]
 ```
 
 ### Ray D'Ollie-O · RDO-013 · Regular
@@ -76,7 +76,7 @@ Ray D'Ollie-O will not ollie until the committee defines "ollie."
 Glasses. Navy sweat. Three binders.
 RDO-013. Regular.
 
-$PROTRADER
+$[TICKER]
 ```
 
 ### Warren Shreddit · WSR-011 · Goofy
@@ -90,7 +90,7 @@ Warren Shreddit reads the filing on the way down the handrail.
 White hair. Papers. Still moving.
 WSR-011. Goofy.
 
-$PROTRADER
+$[TICKER]
 ```
 
 ### Wolf of Wall Ride · WWR-007 · Regular
@@ -104,7 +104,7 @@ Wolf of Wall Ride. Grey suit. Red tie. One hand already a blur.
 Buy low. Pop high. Never stop rolling.
 WWR-007. Regular.
 
-$PROTRADER
+$[TICKER]
 ```
 
 ## Article
