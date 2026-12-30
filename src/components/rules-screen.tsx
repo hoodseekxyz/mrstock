@@ -1,4 +1,3 @@
-import { TICKER } from "@/data/game";
 import { BrandMark, CaBox, ModeNav } from "@/components/chrome";
 
 export function RulesScreen() {
@@ -26,7 +25,7 @@ export function RulesScreen() {
         <article className="slate rule">
           <h2>1 · The earlier coins</h2>
           <p>
-            Two ${TICKER} contracts went up in October 2026, one on Long and one on LetsCash. Both
+            Two $MRSTOCK contracts went up in October 2026, one on Long and one on LetsCash. Both
             are retired. We do not use them, and the coin on this page has nothing to do with them. Please
             do not buy either one.
           </p>

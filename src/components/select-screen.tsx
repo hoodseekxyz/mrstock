@@ -201,7 +201,7 @@ function AcceptCard({ trader, onClose }: { trader: Trader; onClose: () => void }
       <button className="modal-dim" type="button" aria-label="Close" onClick={onClose} />
       <div className="metal accept">
         <p className="kicker">Riding with {trader.name}</p>
-        <h2 id="accept-title">$MRSTOCK</h2>
+        <h2 id="accept-title">$PROTRADER</h2>
         <p className="accept-lead">
           The coin is live on Pons, on Robinhood Chain. The address on the plaque is the only one.
         </p>

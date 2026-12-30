@@ -1,6 +1,6 @@
 export const CHAIN_ID = 4663;
 export const CHAIN_NAME = "Robinhood Chain";
-export const TICKER = "MRSTOCK";
+export const TICKER = "PROTRADER";
 export const SUPPLY = 1_000_000_000;
 /** The coin on Pons, 30 December 2026. */
 export const COIN = "0x552edfba155277450771210e26c16c2c36ce7bf7";
