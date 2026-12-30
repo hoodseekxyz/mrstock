@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { COIN, X_HANDLE, X_URL, tokenUrl } from "@/data/game";
+import { COIN, tokenUrl } from "@/data/game";
 
 export function BrandMark({ compact = false }: { compact?: boolean }) {
   return (
@@ -65,9 +65,7 @@ export function CaBox({ tone = "metal" }: { tone?: "metal" | "inset" }) {
       ) : (
         <span className="ca-soon">Not live. Any address you see is not ours.</span>
       )}
-      <a className="ca-x" href={X_URL} target="_blank" rel="noreferrer">
-        {X_HANDLE}
-      </a>
+      <span className="ca-x">X: soon</span>
     </div>
   );
 }

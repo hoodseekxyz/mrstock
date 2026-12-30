@@ -9,9 +9,6 @@ export function tokenUrl(address: string): string {
   return `https://robin.etherscan.io/token/${address}`;
 }
 
-export const X_URL = "https://x.com/MrStockXYZ";
-export const X_HANDLE = "@MrStockXYZ";
-
 export type Stat = { label: string; value: number };
 
 export type Trader = {
