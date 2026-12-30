@@ -1,7 +1,7 @@
 /** Empty until the coin opens. Set it together with COIN. */
-export const TICKER = "";
+export const TICKER = "OKBOARD";
 /** The coin on Xeno, X Layer. Empty until it opens; every text on the site follows it. */
-export const COIN = "";
+export const COIN = "0x8A9CeceE18F7AF10d55E19e1B5e5b85776162bA1";
 /** Where the Xeno curve ends and the coin migrates. */
 export const LIP_OKB = 60;
 
