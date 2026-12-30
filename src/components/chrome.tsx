@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { COIN, tokenUrl } from "@/data/game";
+import { COIN, ponsUrl, tokenUrl } from "@/data/game";
 
 export function BrandMark({ compact = false }: { compact?: boolean }) {
   return (
@@ -58,6 +58,9 @@ export function CaBox({ tone = "metal" }: { tone?: "metal" | "inset" }) {
           >
             {copied ? "Copied" : COIN}
           </button>
+          <a className="ca-x" href={ponsUrl(COIN)} target="_blank" rel="noreferrer">
+            Pons
+          </a>
           <a className="ca-x" href={tokenUrl(COIN)} target="_blank" rel="noreferrer">
             Explorer
           </a>

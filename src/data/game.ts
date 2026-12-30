@@ -5,6 +5,10 @@ export const SUPPLY = 1_000_000_000;
 /** The coin on Pons, 30 December 2026. */
 export const COIN = "0x552edfba155277450771210e26c16c2c36ce7bf7";
 
+export function ponsUrl(address: string): string {
+  return `https://ponsfamily.com/launchpad/${address}`;
+}
+
 export function tokenUrl(address: string): string {
   return `https://robin.etherscan.io/token/${address}`;
 }
