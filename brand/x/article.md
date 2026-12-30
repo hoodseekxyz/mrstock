@@ -22,7 +22,7 @@ Pick one. Arrows move the floor. Rotate flips the stance. Bio is the chalkboard.
 
 ## The coin
 
-Not live. Two earlier contracts from October 2026 are retired. The next launch is on Pons, on Robinhood Chain. It gets its costs on the rules page first and its address after that.
+Not live. Two earlier contracts from October 2026 are retired. The next launch is on Pons, on Robinhood Chain. The address goes on the site when it is live.
 
 ## What this is not
 

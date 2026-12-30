@@ -25,7 +25,7 @@ Link alanına: `https://mrstock.xyz`
 The desk is open.
 
 Five riders. One tape.
-The coin is not live. It launches on Pons. Costs first, then the address.
+The coin is not live. It launches on Pons. The address goes on the site when it is.
 
 mrstock.xyz
 $MRSTOCK

@@ -17,8 +17,8 @@ export function RulesScreen() {
           <h1>Read this before you drop in.</h1>
           <p>
             MrStock is a skate-shop character select in front of a meme coin. The coin is not live.
-            It launches on Pons, on Robinhood Chain. What a trade costs and who gets it go up here
-            before the address does.
+            It launches on Pons, on Robinhood Chain. The address goes on the
+            plaque below when it is live.
           </p>
         </section>
 
