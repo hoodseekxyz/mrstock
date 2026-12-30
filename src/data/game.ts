@@ -48,6 +48,19 @@ function stats(values: number[]): Stat[] {
 
 export const TRADERS: Trader[] = [
   {
+    id: "bear",
+    name: "Bear Stearns",
+    code: "BRS-001",
+    photo: "/riders/bear-jump.jpg",
+    face: "/riders/bear-face.jpg?v=frame",
+    signature: "Bear Stearns",
+    stance: "REGULAR",
+    bio: "Lives for the next trade. If there's a loophole, he'll find it, leverage it, and double it. Discipline is for other people. It worked yesterday, it'll work again.",
+    line: "Loophole. Leverage. Double. Next trade.",
+    special: "Triple-leverage Burnside",
+    stats: stats([8, 9, 6, 5, 4, 3, 9, 2, 8]),
+  },
+  {
     id: "tony",
     name: "Tony Stock",
     code: "TST-001",
@@ -59,19 +72,6 @@ export const TRADERS: Trader[] = [
     line: "Numbers are just another line. Drop in.",
     special: "60 OKB lip stall",
     stats: stats([7, 5, 6, 4, 8, 5, 3, 6, 7]),
-  },
-  {
-    id: "bear",
-    name: "Bear Stearns",
-    code: "BRS-001",
-    photo: "/riders/bear.jpg?v=frame",
-    face: "/riders/bear-face.jpg?v=frame",
-    signature: "Bear Stearns",
-    stance: "REGULAR",
-    bio: "Lives for the next trade. If there's a loophole, he'll find it, leverage it, and double it. Discipline is for other people. It worked yesterday, it'll work again.",
-    line: "Loophole. Leverage. Double. Next trade.",
-    special: "Triple-leverage Burnside",
-    stats: stats([8, 9, 6, 5, 4, 3, 9, 2, 8]),
   },
   {
     id: "ray",
