@@ -7,7 +7,6 @@ export function useTape(): Tape | null {
   useEffect(() => {
     let on = true;
     async function read() {
-      if (document.hidden) return;
       try {
         const res = await fetch("/api/tape");
         if (res.ok && on) setTape((await res.json()) as Tape);
@@ -16,10 +15,15 @@ export function useTape(): Tape | null {
       }
     }
     void read();
-    const id = setInterval(read, 15_000);
+    const again = () => {
+      if (!document.hidden) void read();
+    };
+    const id = setInterval(again, 15_000);
+    document.addEventListener("visibilitychange", again);
     return () => {
       on = false;
       clearInterval(id);
+      document.removeEventListener("visibilitychange", again);
     };
   }, []);
   return tape;
