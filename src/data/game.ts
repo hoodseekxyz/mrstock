@@ -2,8 +2,8 @@ export const CHAIN_ID = 4663;
 export const CHAIN_NAME = "Robinhood Chain";
 export const TICKER = "MRSTOCK";
 export const SUPPLY = 1_000_000_000;
-/** The coin address, once it exists. Empty: the plaque says it is not live. */
-export const COIN = "";
+/** The coin on Pons, 30 December 2026. */
+export const COIN = "0x552edfba155277450771210e26c16c2c36ce7bf7";
 
 export function tokenUrl(address: string): string {
   return `https://robin.etherscan.io/token/${address}`;

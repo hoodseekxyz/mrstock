@@ -28,10 +28,10 @@ export function DeskScreen() {
 
         <section className="metal hero">
           <p className="kicker">MrStock · the desk</p>
-          <h1>The floor is open. The coin is not.</h1>
+          <h1>The floor is open. So is the coin.</h1>
           <p>
-            ${TICKER} is not live. It launches on Pons, on Robinhood Chain. The address
-            goes on the plaque when it is. Until then this is a skate shop with a trading floor in it.
+            ${TICKER} is live on Pons, on Robinhood Chain. The address on
+            the plaque is the only one. The floor below is still practice.
           </p>
         </section>
 

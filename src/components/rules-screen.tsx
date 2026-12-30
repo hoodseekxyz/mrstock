@@ -16,9 +16,8 @@ export function RulesScreen() {
           <p className="kicker">House rules</p>
           <h1>Read this before you drop in.</h1>
           <p>
-            MrStock is a skate-shop character select in front of a meme coin. The coin is not live.
-            It launches on Pons, on Robinhood Chain. The address goes on the
-            plaque below when it is live.
+            MrStock is a skate-shop character select in front of a meme coin. The coin is live on
+            Pons, on Robinhood Chain. The address on the plaque below is the only one.
           </p>
         </section>
 
@@ -28,7 +27,7 @@ export function RulesScreen() {
           <h2>1 · The earlier coins</h2>
           <p>
             Two ${TICKER} contracts went up in October 2026, one on Long and one on LetsCash. Both
-            are retired. We do not use them, and the next coin has nothing to do with them. Please
+            are retired. We do not use them, and the coin on this page has nothing to do with them. Please
             do not buy either one.
           </p>
         </article>
